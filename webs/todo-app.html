@@ -236,7 +236,7 @@
     });
 
     clearCompleted.addEventListener("click", () => {
-      tasks.filter(task => !task.completed);
+      tasks = tasks.filter(task => !task.completed);
       saveTasks();
       renderTasks();
     });
